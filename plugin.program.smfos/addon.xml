@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.program.smfos" name="SMF-OS Wizard" version="1.0.0" provider-name="Sunny">
+    <news>SMF-OS Wizard v1.0.0 - One-click install.</news>
+    <assets>
+        <icon width="256" height="256">icon.png</icon>
+        <fanart width="1280" height="720">fanart.jpg</fanart>
+    </assets>
+    <metadata>
+        <summary>SMF-OS Build Wizard - One-click install</summary>
+        <description>Downloads and installs the SMF-OS Kodi build.</description>
+        <disclaimer>For educational purposes only.</disclaimer>
+    </metadata>
+    <extension point="xbmc.python.module" python="3">
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="xbmcvfs" version="0.0.0"/>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <language>en</language>
+        <platform>all</platform>
+    </extension>
+</addon>

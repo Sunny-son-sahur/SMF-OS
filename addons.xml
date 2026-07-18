@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+    <addon id="repository.smfos" name="SMF-OS Repository" version="1.0.0" provider-name="Sunny">
+        <news>SMF-OS v1.0.0 - Initial release.</news>
+        <metadata>
+            <summary>SMF-OS Kodi Build Repository</summary>
+            <description>Custom Kodi build with Arctic Horizon 2, The Crew, Scrubs V2, Elementum, and more.</description>
+            <disclaimer>For educational purposes only.</disclaimer>
+        </metadata>
+        <extension point="xbmc.addon.repository" name="SMF-OS Repository">
+            <info compressed="false">https://sunny-son-sahur.github.io/SMF-OS/addons.xml</info>
+            <checksum>https://sunny-son-sahur.github.io/SMF-OS/addons.xml.md5</checksum>
+            <datadir zip="true">https://sunny-son-sahur.github.io/SMF-OS/zips/</datadir>
+        </extension>
+        <extension point="xbmc.addon.metadata">
+            <language>en</language>
+            <platform>all</platform>
+        </extension>
+    </addon>
+    <addon id="plugin.program.smfos" name="SMF-OS Wizard" version="1.0.0" provider-name="Sunny">
+        <news>SMF-OS Wizard v1.0.0 - One-click install.</news>
+        <metadata>
+            <summary>SMF-OS Build Wizard - One-click install</summary>
+            <description>Downloads and installs the SMF-OS Kodi build.</description>
+            <disclaimer>For educational purposes only.</disclaimer>
+        </metadata>
+        <extension point="xbmc.python.module" python="3">
+            <import addon="xbmc.python" version="3.0.0"/>
+            <import addon="xbmcvfs" version="0.0.0"/>
+        </extension>
+        <extension point="xbmc.addon.metadata">
+            <language>en</language>
+            <platform>all</platform>
+        </extension>
+    </addon>
+</addons>
